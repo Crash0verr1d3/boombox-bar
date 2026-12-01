@@ -4,6 +4,8 @@ A small native macOS menu bar app for controlling a JBL Bluetooth speaker. I wro
 
 It talks to the speaker over JBL's private Bluetooth LE control channel, and to macOS for audio routing. There's no cloud, no account and no telemetry.
 
+Made by [Crash0v3rr1d3](https://crash0v3rr1d3.com).
+
 > Verified on a **JBL Boombox 3** (product ID `206D`). It will probably work on other JBL speakers that use the same legacy "AA" protocol with a 3-band EQ (Charge 5, Flip 6, Pulse 5, Xtreme 3, Boombox 2), but those are untested. Reports are welcome.
 
 ## Features
